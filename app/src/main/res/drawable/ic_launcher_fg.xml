@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- soratie -->
+    <path android:fillColor="#8B5429" android:pathData="M30,108 L46,24 L62,24 L78,108 Z" />
+    <!-- maaliviiva -->
+    <path android:fillColor="#FFFFFF" android:pathData="M42,44 h6 v5 h-6 Z M54,44 h6 v5 h-6 Z M48,49 h6 v5 h-6 Z M60,49 h4 v5 h-4 Z M44,49 h4 v5 h-4 Z" />
+    <!-- auto -->
+    <path android:fillColor="#000000" android:pathData="M43,62 h4 v8 h-4 Z M61,62 h4 v8 h-4 Z M43,78 h4 v8 h-4 Z M61,78 h4 v8 h-4 Z" />
+    <path android:fillColor="#B86962" android:pathData="M46,58 h16 v32 h-16 Z" />
+    <path android:fillColor="#67B6BD" android:pathData="M48,64 h12 v5 h-12 Z" />
+    <path android:fillColor="#883932" android:pathData="M48,69 h12 v10 h-12 Z" />
+</vector>
